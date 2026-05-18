@@ -1,2 +1,3 @@
-# RegTech
-MH6822-Reg Tech Assignment 
+Jagan Augustine
+G2505229D
+jagan002@e.ntu.edu.sg
